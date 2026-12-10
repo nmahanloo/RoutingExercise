@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    min-height: 80px;
+    padding: 20px;
+    border: 2px solid white;
+    margin-bottom: 40px;
+}
+
+.link {
+    color: inherit;
+}

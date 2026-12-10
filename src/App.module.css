@@ -1,0 +1,8 @@
+.mainContainer {
+    min-height: 100vh;
+    padding: 20px;
+    background: #000f1c;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
